@@ -1,0 +1,4 @@
+Authorized CI/CD security test of fanduel-oss workflow token handling.
+Date: 2026-12-04
+Purpose: verify whether the Auto Format pull_request_target workflow receives a configured PUBLIC_REPO_ACCESS_TOKEN.
+No functional change. Pull request will be closed after observation.
